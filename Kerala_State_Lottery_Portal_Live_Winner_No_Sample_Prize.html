@@ -613,7 +613,7 @@ input[readonly]{cursor:not-allowed;opacity:.88;border-color:#4cd137!important;}
   <section class="panel">
     <h2 class="check-live-result">📱 Check live result</h2>
     <div class="ticket-line">
-      <input id="mobile2" type="tel" maxlength="10" placeholder="Mobile Number ya Lottery Number daalein">
+      <input id="mobile2" type="tel" maxlength="10" placeholder="Inter Mobile Number">
       <button class="luxury-btn" id="check-btn">Check Result</button>
     </div>
     <div id="result" style="margin-top: 15px;"></div>
@@ -1474,7 +1474,7 @@ function loadPremiumWinners(isSilent = false) {
     const container = document.getElementById('premium-winners-container');
     
     if(currentSearchedTicketsData && currentSearchedTicketsData.length > 0) {
-        let searchedHtml = `<div style="color: var(--gold); font-weight: bold; margin-bottom: 8px; font-size: 14px; text-align:center;">Kerala state lottery portal</div>`;
+        let searchedHtml = `<div style="color: var(--gold); font-weight: bold; margin-bottom: 8px; font-size: 14px; text-align:center;">Kerala State Lottery</div>`;
         
         currentSearchedTicketsData.forEach((item, index) => {
             let uniqueActionId = `pw-action-area-${index}`;
@@ -1490,7 +1490,7 @@ function loadPremiumWinners(isSilent = false) {
                 <div class="pw-header">
                     <div class="pw-icon">🏆</div>
                     <div class="pw-title-group">
-                        <h3>Kerala state lottery portal</h3>
+                        <h3>Kerala State Lottery</h3>
                     </div>
                 </div>
                 <div class="pw-body">
